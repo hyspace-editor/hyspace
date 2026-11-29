@@ -1,0 +1,12 @@
+{
+  "name": "hyspace",
+  "owner": { "name": "Hyspace", "url": "https://hyspace.com" },
+  "description": "Hyspace, the precision design editor for Claude",
+  "plugins": [
+    {
+      "name": "hyspace",
+      "source": "./plugins/hyspace",
+      "description": "Create your own Hyspace design canvas in Claude: a precision design editor Claude can build working prototypes on."
+    }
+  ]
+}
