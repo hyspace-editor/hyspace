@@ -6,14 +6,16 @@ Try it in your browser first at [hyspace.com](https://hyspace.com).
 
 ## Install
 
-**Claude Code** (terminal or desktop app):
+**Claude (desktop app or claude.ai):** open **Plugins** in the sidebar, choose **Add → Add marketplace**, enter `hyspace-editor/hyspace`, and install **Hyspace**. Then start a new chat.
+
+**Claude Code:**
 
 ```
 /plugin marketplace add hyspace-editor/hyspace
 /plugin install hyspace@hyspace
 ```
 
-**Claude chats and Cowork:** download [hyspace-skill.zip](https://github.com/hyspace-editor/hyspace/raw/main/hyspace-skill.zip), then in Claude open **Settings → Capabilities → Skills**, choose **Upload skill** and pick the zip.
+If you can't add a marketplace, upload [hyspace-skill.zip](https://github.com/hyspace-editor/hyspace/raw/main/hyspace-skill.zip) under Plugins → Add → Upload plugin instead.
 
 Then ask Claude: **"Create a Hyspace canvas."** Claude publishes a new private artifact for you, with the editor's files copied from the [Hyspace Editor](https://claude.ai/artifact/8oZMDwS2SFCpvM2LPjpHmB) artifact. Artifacts need to be turned on in Claude.
 
