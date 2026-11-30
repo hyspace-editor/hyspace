@@ -1,7 +1,7 @@
 {
   "name": "hyspace",
   "displayName": "Hyspace",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "Create your own Hyspace design canvas in Claude: a precision design editor, built on OpenPencil, that Claude can build working prototypes on.",
   "author": { "name": "Hyspace", "url": "https://hyspace.com" },
   "homepage": "https://hyspace.com",

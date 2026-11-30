@@ -45,7 +45,7 @@ This needs the Artifact tool. If it isn't available, tell the user that creating
    If the publish says a file can't be copied because the Hyspace Editor artifact can't be opened, tell the user it isn't reachable from their account right now and to try again later or see hyspace.com. Don't build the editor any other way.
 
 4. **Give the user the link.** Tell them:
-   - the canvas opens with a starter frame, and saves as they work;
+   - the canvas opens blank and saves as they work;
    - it's private until they share it from its Share menu, and people they share with can edit and comment with them in real time;
    - they can ask Claude to build working prototypes into it.
 
