@@ -6,7 +6,7 @@ Try it in your browser first at [hyspace.com](https://hyspace.com).
 
 ## Install
 
-**Claude (desktop app or claude.ai):** open **Plugins** in the sidebar, choose **Add → Add marketplace**, enter `hyspace-editor/hyspace`, and install **Hyspace**. Then start a new chat.
+**Claude (desktop app or claude.ai):** open **Plugins** in the sidebar, choose **Add → Add marketplace**, and enter `hyspace-editor/hyspace`. Hyspace turns on as soon as it’s added. Then start a new chat.
 
 **Claude Code:**
 
