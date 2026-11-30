@@ -1,6 +1,6 @@
 # Third-party notices
 
-The Hyspace editor bundled in `plugins/hyspace/skills/hyspace/editor/` includes the following third-party software and fonts.
+The Hyspace editor (published in the Hyspace Editor artifact and copied into each canvas) includes the following third-party software and fonts.
 
 | Component | License |
 |---|---|

@@ -5,32 +5,46 @@ description: Create a new Hyspace design canvas for the user, published as their
 
 # Hyspace
 
-Hyspace is a design editor (frames, auto layout, components, the pen tool, Figma import, live code layers) that runs as a Claude artifact. Each canvas is its own artifact: the editor's files, plus the canvas saved in that artifact's database. This skill publishes a fresh copy of the editor as a new artifact the user owns.
+Hyspace is a design editor (frames, auto layout, components, the pen tool, Figma import, live code layers) that runs as a Claude artifact. Each canvas is its own artifact: a small page, the editor's files, and the canvas saved in that artifact's database.
+
+The editor's files live in the **Hyspace Editor** artifact:
+
+`https://claude.ai/artifact/8oZMDwS2SFCpvM2LPjpHmB`
+
+A new canvas is a new artifact that copies those files server side (nothing is downloaded) and carries the page below. This works anywhere the Artifact tool can publish: regular Claude chats, Cowork and Claude Code.
 
 ## Create a canvas
 
-This needs the Artifact tool. If it isn't available in this session, tell the user that creating a Hyspace canvas needs Claude Code (the desktop app or the terminal) with artifacts, and stop.
+This needs the Artifact tool. If it isn't available, tell the user that creating a Hyspace canvas needs artifacts turned on in Claude, and stop.
 
-1. **Copy the editor somewhere publishable.** Artifact sources must sit under the working directory or the scratchpad, and this plugin is installed elsewhere. Copy the bundled editor into the scratchpad:
+1. **List the editor's files.** Artifact tool, `action: "list"`, `scope: "files"`, `url` set to the Hyspace Editor artifact above. Keep every path except `index.html`. Don't read the files: they're the built editor, about 60 of them.
 
+2. **Write the page.** Save this exactly as `index.html` (in the scratchpad when there is one). If the user named the canvas, put that name in `<title>` (escape `&` and `<`); otherwise keep "Hyspace".
+
+   ```html
+   <title>Hyspace</title>
+   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+   <link rel="stylesheet" href="./editor.css">
+   <style>html, body { height: 100%; margin: 0; } body { background: #ECEBE6; } @media (prefers-color-scheme: dark) { body { background: #1A1815; } }</style>
+   <div id="app"><p style="font: 13px/1.4 'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif; color: #8A857C; text-align: center; margin-top: 40vh;">Loading Hyspace…</p></div>
+   <script>self.HYSPACE_EDITION = ""</script>
+   <script type="module" src="./editor.js"></script>
    ```
-   cp -R "${CLAUDE_PLUGIN_ROOT}/skills/hyspace/editor" "<scratchpad>/hyspace-canvas"
-   ```
 
-   If the user named the canvas, change the `<title>` in the copied `index.html` to that name (escape `&` and `<`). Otherwise leave it as "Hyspace".
+   This page is the Hyspace editor's fixed shell. Publish it as given: don't restyle it or load the artifact design skill for it.
 
-2. **Publish it as a new artifact** with the Artifact tool:
-   - `file_path`: `<scratchpad>/hyspace-canvas/index.html`
-   - `root`: `<scratchpad>/hyspace-canvas`
-   - `files`: every path listed in `${CLAUDE_PLUGIN_ROOT}/skills/hyspace/files.json`, each as `{ "path": "<path>" }`
+3. **Publish it as a new artifact** (don't pass `url`):
+   - `file_path`: the `index.html` from step 2
+   - `files`: a map with one entry per path from step 1, each
+     `"<path>": {"artifact": "https://claude.ai/artifact/8oZMDwS2SFCpvM2LPjpHmB", "path": "<path>"}`
    - `icon`: `canvas`
+   - `description`: `A Hyspace design canvas.`
    - `capabilities`: exactly
      `{"artifact": {}, "assets": {}, "comments": {"customAnchors": true}, "db": {}, "room": {}, "user": {}}`
-   - Don't pass `url`: this makes a new artifact.
 
-   These files are the Hyspace editor, published unchanged. There's no need to read them or to load the artifact design skill for this page.
+   If the publish says a file can't be copied because the Hyspace Editor artifact can't be opened, tell the user it isn't reachable from their account right now and to try again later or see hyspace.com. Don't build the editor any other way.
 
-3. **Give the user the link.** Tell them:
+4. **Give the user the link.** Tell them:
    - the canvas opens with a starter frame, and saves as they work;
    - it's private until they share it from its Share menu, and people they share with can edit and comment with them in real time;
    - they can ask Claude to build working prototypes into it.
@@ -39,6 +53,6 @@ This needs the Artifact tool. If it isn't available in this session, tell the us
 
 A Hyspace canvas is an artifact with `AGENTS.md` published beside its page. Before changing a canvas's layers or adding a prototype to a code layer, read that artifact's `AGENTS.md` (Artifact tool, `action: "read"`, `path: "AGENTS.md"`) and follow it. It describes how layers are stored in the artifact's database and how to publish a prototype page into a code layer.
 
-## Update a canvas to this version of the editor
+## Update a canvas to the latest editor
 
-Only when the user asks. Copy the editor as in step 1, then publish it with `url` set to their canvas, the same `files` and no `capabilities` (they're kept). Their canvas is stored in the artifact's database, so it isn't affected. Keep the canvas's existing title: copy its `<title>` from a read of the artifact into the copied `index.html` first.
+Only when the user asks. List the Hyspace Editor's files as in step 1, read the user's canvas to get its current page, and publish that page back with `url` set to their canvas, the same `files` map as step 3 and no `capabilities` (they're kept). The canvas itself is stored in the artifact's database, so it isn't affected, and its title stays as it was.

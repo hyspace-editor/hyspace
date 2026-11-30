@@ -4,22 +4,24 @@ Hyspace is a precision design editor that lives inside Claude: frames, auto layo
 
 Try it in your browser first at [hyspace.com](https://hyspace.com).
 
-## Install (Claude Code)
+## Install
+
+**Claude Code** (terminal or desktop app):
 
 ```
 /plugin marketplace add hyspace-editor/hyspace
 /plugin install hyspace@hyspace
 ```
 
-Then ask Claude: **"Create a Hyspace canvas."**
+**Claude chats and Cowork:** download [hyspace-skill.zip](https://github.com/hyspace-editor/hyspace/raw/main/hyspace-skill.zip), then in Claude open **Settings → Capabilities → Skills**, choose **Upload skill** and pick the zip.
 
-Creating a canvas needs Claude Code (the desktop app or the terminal) with artifacts.
+Then ask Claude: **"Create a Hyspace canvas."** Claude publishes a new private artifact for you, with the editor's files copied from the [Hyspace Editor](https://claude.ai/artifact/8oZMDwS2SFCpvM2LPjpHmB) artifact. Artifacts need to be turned on in Claude.
 
 ## What's in here
 
 - `.claude-plugin/marketplace.json`: the marketplace
 - `plugins/hyspace/`: the plugin
   - `skills/hyspace/SKILL.md`: how Claude creates and works with Hyspace canvases
-  - `skills/hyspace/editor/`: the built Hyspace editor, published as each new canvas
+- `hyspace-skill.zip`: the same skill, packaged for uploading to Claude
 
 Hyspace's canvas is built on [OpenPencil](https://openpencil.dev) (MIT). See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
