@@ -31,6 +31,8 @@ Then ask Claude: **"Create a Hyspace canvas."** Claude publishes a new canvas as
 
 ## Privacy
 
+The short version is below; the full [Privacy policy](PRIVACY.md) has the details.
+
 - **Your canvases stay in your Claude account.** Each canvas is your own artifact, and its layers, images and comments are saved with it. Hyspace has no servers of its own and collects nothing.
 - **Sharing is up to you.** A canvas is private until you share it from its Share menu.
 - **Fonts come from Google Fonts.** The canvas loads its interface font, and any Google Font your text uses, from Google Fonts, so Google sees those requests as it would for any website that uses Google Fonts.
@@ -42,8 +44,8 @@ Hyspace's canvas runs on [OpenPencil](https://openpencil.dev), an open-source de
 
 ## Licence
 
-Hyspace is licensed under the GNU Affero General Public License v3.0 or later (AGPL-3.0-or-later). The third-party software and fonts it includes keep their own licences.
+Hyspace is licensed under the GNU Affero General Public License v3.0 or later (AGPL-3.0-or-later); see [LICENSE](LICENSE). The third-party software and fonts it includes keep their own licences.
 
 ---
 
-<sub>**Repository contents:** `.claude-plugin/marketplace.json` (the marketplace), `plugins/hyspace/skills/hyspace/SKILL.md` (how Claude creates and works with Hyspace canvases), `hyspace-skill.zip` (the same skill, packaged for uploading to Claude), `docs/` (images for this page).</sub>
+<sub>**Repository contents:** `.claude-plugin/marketplace.json` (the marketplace), `plugins/hyspace/skills/hyspace/SKILL.md` (how Claude creates and works with Hyspace canvases), `hyspace-skill.zip` (the same skill, packaged for uploading to Claude), `docs/` (images for this page), `LICENSE`, `PRIVACY.md`.</sub>
