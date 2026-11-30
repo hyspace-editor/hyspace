@@ -40,6 +40,10 @@ Then ask Claude: **"Create a Hyspace canvas."** Claude publishes a new canvas as
 
 Hyspace's canvas runs on [OpenPencil](https://openpencil.dev), an open-source design engine (MIT). See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) for its licence and the other software and fonts included.
 
+## Licence
+
+Hyspace is licensed under the GNU Affero General Public License v3.0 or later (AGPL-3.0-or-later). The third-party software and fonts it includes keep their own licences.
+
 ---
 
 <sub>**Repository contents:** `.claude-plugin/marketplace.json` (the marketplace), `plugins/hyspace/skills/hyspace/SKILL.md` (how Claude creates and works with Hyspace canvases), `hyspace-skill.zip` (the same skill, packaged for uploading to Claude), `docs/` (images for this page).</sub>

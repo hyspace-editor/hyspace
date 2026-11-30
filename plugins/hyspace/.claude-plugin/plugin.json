@@ -9,6 +9,7 @@
   },
   "homepage": "https://hyspace.com",
   "repository": "https://github.com/hyspace-editor/hyspace",
+  "license": "AGPL-3.0-or-later",
   "keywords": [
     "design",
     "canvas",
