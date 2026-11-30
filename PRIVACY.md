@@ -23,6 +23,10 @@ Nothing. Hyspace has no servers, accounts, analytics or tracking of its own.
 
 Prototype pages Claude builds into a code layer can load libraries from public CDNs (cdnjs, jsDelivr, unpkg) when they run. Those CDNs receive the requests, as they would for any web page.
 
+## The hyspace.com website
+
+hyspace.com counts visits and clicks (such as "Add Hyspace plugin to Claude" and the copy buttons) with [Umami](https://umami.is), a cookieless analytics service. It records pages viewed, referrers, country and device type, without cookies and without identifying you. This applies to the website only, never to canvases inside Claude.
+
 ## Contact
 
 hyspace@hyspace.com
