@@ -1,12 +1,15 @@
 {
   "name": "hyspace",
-  "owner": { "name": "Hyspace", "url": "https://hyspace.com" },
-  "description": "Hyspace, the precision design editor for Claude",
+  "owner": {
+    "name": "Hyspace",
+    "url": "https://hyspace.com"
+  },
+  "description": "Hyspace, the free precision design canvas for Claude",
   "plugins": [
     {
       "name": "hyspace",
       "source": "./plugins/hyspace",
-      "description": "Create your own Hyspace design canvas in Claude: a precision design editor Claude can build working prototypes on."
+      "description": "A free, precision design canvas for Claude. Frames, auto layout and pixel-sharp editing tools, with working prototypes Claude builds right beside your designs."
     }
   ]
 }

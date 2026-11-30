@@ -1,8 +1,18 @@
 # Hyspace for Claude
 
-Hyspace is a precision design editor that lives inside Claude: frames, auto layout, components, the pen tool and Figma import, on a canvas Claude can build working prototypes on. Each canvas is your own private Claude artifact; share its link to design together.
+A free, precision design canvas for Claude. Frames, auto layout and pixel-sharp editing tools, on a canvas Claude can build on. Built on Claude artifacts for easy sharing and collaboration.
 
-Try it in your browser first at [hyspace.com](https://hyspace.com).
+![A Hyspace canvas: a page design in frames and auto layout, with the layers list on the left and properties on the right](docs/screenshot.png)
+
+Try it in your browser first at [hyspace.com](https://hyspace.com/demo/).
+
+## What you can do
+
+- **Design with precision:** frames, auto layout, components, pixel-sharp selection and the pen tool.
+- **Use any Google Font:** search all of Google Fonts from the text panel.
+- **Bring in Figma files:** drop a Figma (.fig) file on the canvas, and its pages come in with their layers, components and images.
+- **Ask Claude for a working prototype:** it lands on the canvas as a live code layer you can click through, and one click turns it into editable layers.
+- **Design together:** share the canvas's link to edit at the same time, with live cursors and comments.
 
 ## Install
 
@@ -17,13 +27,19 @@ Try it in your browser first at [hyspace.com](https://hyspace.com).
 
 If you can't add a marketplace, upload [hyspace-skill.zip](https://github.com/hyspace-editor/hyspace/raw/main/hyspace-skill.zip) under Plugins → Add → Upload plugin instead.
 
-Then ask Claude: **"Create a Hyspace canvas."** Claude publishes a new private artifact for you, with the editor's files copied from the [Hyspace Editor](https://claude.ai/artifact/8oZMDwS2SFCpvM2LPjpHmB) artifact. Artifacts need to be turned on in Claude.
+Then ask Claude: **"Create a Hyspace canvas."** Claude publishes a new canvas as a private artifact in your account. Artifacts need to be turned on in Claude.
 
-## What's in here
+## Privacy
 
-- `.claude-plugin/marketplace.json`: the marketplace
-- `plugins/hyspace/`: the plugin
-  - `skills/hyspace/SKILL.md`: how Claude creates and works with Hyspace canvases
-- `hyspace-skill.zip`: the same skill, packaged for uploading to Claude
+- **Your canvases stay in your Claude account.** Each canvas is your own artifact, and its layers, images and comments are saved with it. Hyspace has no servers of its own and collects nothing.
+- **Sharing is up to you.** A canvas is private until you share it from its Share menu.
+- **Fonts come from Google Fonts.** The canvas loads its interface font, and any Google Font your text uses, from Google Fonts, so Google sees those requests as it would for any website that uses Google Fonts.
+- **The editor is copied from the [Hyspace Editor](https://claude.ai/artifact/8oZMDwS2SFCpvM2LPjpHmB) artifact** when Claude creates a canvas; nothing about you or your canvas is sent back to it.
 
-Hyspace's canvas is built on [OpenPencil](https://openpencil.dev) (MIT). See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+## Built on OpenPencil
+
+Hyspace's canvas runs on [OpenPencil](https://openpencil.dev), an open-source design engine (MIT). See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) for its licence and the other software and fonts included.
+
+---
+
+<sub>**Repository contents:** `.claude-plugin/marketplace.json` (the marketplace), `plugins/hyspace/skills/hyspace/SKILL.md` (how Claude creates and works with Hyspace canvases), `hyspace-skill.zip` (the same skill, packaged for uploading to Claude), `docs/` (images for this page).</sub>

@@ -1,10 +1,23 @@
 {
   "name": "hyspace",
   "displayName": "Hyspace",
-  "version": "0.2.1",
-  "description": "Create your own Hyspace design canvas in Claude: a precision design editor, built on OpenPencil, that Claude can build working prototypes on.",
-  "author": { "name": "Hyspace", "url": "https://hyspace.com" },
+  "version": "0.3.0",
+  "description": "A free, precision design canvas for Claude. Frames, auto layout and pixel-sharp editing tools, with working prototypes Claude builds right beside your designs.",
+  "author": {
+    "name": "Hyspace",
+    "url": "https://hyspace.com"
+  },
   "homepage": "https://hyspace.com",
   "repository": "https://github.com/hyspace-editor/hyspace",
-  "keywords": ["design", "canvas", "prototype", "figma", "artifact", "openpencil"]
+  "keywords": [
+    "design",
+    "canvas",
+    "prototype",
+    "ui",
+    "wireframe",
+    "collaboration",
+    "figma-import",
+    "artifact",
+    "openpencil"
+  ]
 }
