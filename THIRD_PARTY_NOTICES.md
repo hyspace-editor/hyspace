@@ -1,23 +1,19 @@
 # Third-party notices
 
-The Hyspace editor (published in the Hyspace Editor artifact and copied into each canvas) includes the following third-party software and fonts.
+The Hyspace editor is published into each canvas together with the following third-party software.
 
 | Component | License |
 |---|---|
-| OpenPencil packages (@open-pencil/core, vue, scene-graph, fig, kiwi, pen, taffy, mermaid, dom-css, html-engine) 0.17.0 | MIT (below) |
-| CanvasKit (@open-pencil/canvaskit, Skia) | BSD-3-Clause |
-| Vue 3.5 | MIT |
-| harfbuzzjs | MIT |
-| elkjs | EPL-2.0 OR GPL-3.0-or-later |
-| Inter, Caveat, Noto Naskh Arabic, OpenPencil Emoji Metrics (fonts shipped with OpenPencil) | SIL Open Font License 1.1 |
-| IBM Plex Sans | SIL Open Font License 1.1 |
+| React 18.3.1 and ReactDOM 18.3.1 (`lib/react/`, for prototype pages in code layers) | MIT (below) |
 
-## OpenPencil
+The editor's interface font, IBM Plex Sans (SIL Open Font License 1.1), and any Google Font used in a design are loaded from Google Fonts, not shipped with Hyspace.
+
+## React
 
 ```
 MIT License
 
-Copyright (c) 2026 Danila Poyarkov and OpenPencil contributors
+Copyright (c) Facebook, Inc. and its affiliates.
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal

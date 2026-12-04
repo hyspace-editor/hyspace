@@ -8,10 +8,9 @@ Try it in your browser first at [hyspace.com](https://hyspace.com/demo/).
 
 ## What you can do
 
-- **Design with precision:** frames, auto layout, components, pixel-sharp selection and the pen tool.
+- **Design with precision:** frames, auto layout with spacing handles, components with variants and properties, rotation, pixel-sharp selection and the pen tool.
 - **Use any Google Font:** search all of Google Fonts from the text panel.
-- **Bring in Figma files:** drop a Figma (.fig) file on the canvas, and its pages come in with their layers, components and images.
-- **Ask Claude for a working prototype:** it lands on the canvas as a live code layer you can click through, and one click turns it into editable layers.
+- **Ask Claude for a working prototype:** it lands on the canvas as a live code layer you can click through, and one click turns it into editable layers (design-system components come through as component instances).
 - **Design together:** share the canvas's link to edit at the same time, with live cursors and comments.
 
 ## Install
@@ -36,11 +35,11 @@ The short version is below; the full [Privacy policy](PRIVACY.md) has the detail
 - **Your canvases stay in your Claude account.** Each canvas is your own artifact, and its layers, images and comments are saved with it. Hyspace has no servers of its own and collects nothing.
 - **Sharing is up to you.** A canvas is private until you share it from its Share menu.
 - **Fonts come from Google Fonts.** The canvas loads its interface font, and any Google Font your text uses, from Google Fonts, so Google sees those requests as it would for any website that uses Google Fonts.
-- **The editor is copied from the [Hyspace Editor](https://claude.ai/artifact/8oZMDwS2SFCpvM2LPjpHmB) artifact** when Claude creates a canvas; nothing about you or your canvas is sent back to it.
+- **The editor ships inside the plugin.** Claude publishes it from the plugin's own files when it creates a canvas. Nothing is downloaded, and the canvas never loads code from anywhere else.
 
-## Built on OpenPencil
+## Third-party software
 
-Hyspace's canvas runs on [OpenPencil](https://openpencil.dev), an open-source design engine (MIT). See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) for its licence and the other software and fonts included.
+Canvases include React 18.3.1 (MIT) for the prototypes Claude builds into code layers. See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
 
 ## Licence
 
@@ -48,4 +47,4 @@ Hyspace is licensed under the GNU Affero General Public License v3.0 or later (A
 
 ---
 
-<sub>**Repository contents:** `.claude-plugin/marketplace.json` (the marketplace), `plugins/hyspace/skills/hyspace/SKILL.md` (how Claude creates and works with Hyspace canvases), `hyspace-skill.zip` (the same skill, packaged for uploading to Claude), `docs/` (images for this page), `LICENSE`, `PRIVACY.md`.</sub>
+<sub>**Repository contents:** `.claude-plugin/marketplace.json` (the marketplace), `plugins/hyspace/skills/hyspace/SKILL.md` (how Claude creates and works with Hyspace canvases), `plugins/hyspace/skills/hyspace/editor/` (the editor and the files published with each canvas), `hyspace-skill.zip` (the same skill, packaged for uploading to Claude), `docs/` (images for this page), `LICENSE`, `PRIVACY.md`.</sub>

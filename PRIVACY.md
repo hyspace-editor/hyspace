@@ -1,6 +1,6 @@
 # Hyspace privacy policy
 
-*Last updated: 29 November 2026*
+*Last updated: 3 December 2026*
 
 Hyspace is a design canvas that runs inside Claude as an artifact. This policy covers the Hyspace plugin and the canvases it creates.
 
@@ -17,11 +17,11 @@ Nothing. Hyspace has no servers, accounts, analytics or tracking of its own.
 ## Services Hyspace contacts
 
 - **Google Fonts.** The canvas loads its interface font, and any Google Font your text uses, from Google Fonts (fonts.googleapis.com and fonts.gstatic.com). Google receives those requests, including your IP address, as it would for any website that uses Google Fonts. No canvas content is sent. See [Google's privacy policy](https://policies.google.com/privacy).
-- **The Hyspace Editor artifact.** When Claude creates a canvas, it copies the editor's files from the [Hyspace Editor](https://claude.ai/artifact/8oZMDwS2SFCpvM2LPjpHmB) artifact on Claude's servers. Nothing about you or your canvas is sent back to it.
+- **Nothing else.** The editor ships inside the plugin and is published from the plugin's own files when Claude creates a canvas. The canvas doesn't check for updates or load code from anywhere else.
 
 ## Prototypes in code layers
 
-Prototype pages Claude builds into a code layer can load libraries from public CDNs (cdnjs, jsDelivr, unpkg) when they run. Those CDNs receive the requests, as they would for any web page.
+Prototype pages Claude builds into a code layer use the copy of React published with the canvas, and keep any other code inside the page, so they don't contact other services.
 
 ## The hyspace.com website
 

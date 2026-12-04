@@ -1,7 +1,7 @@
 {
   "name": "hyspace",
   "displayName": "Hyspace",
-  "version": "0.3.0",
+  "version": "0.4.0",
   "description": "A free, precision design canvas for Claude. Frames, auto layout and pixel-sharp editing tools, with working prototypes Claude builds right beside your designs.",
   "author": {
     "name": "Hyspace",
@@ -18,8 +18,6 @@
     "ui",
     "wireframe",
     "collaboration",
-    "figma-import",
-    "artifact",
-    "openpencil"
+    "artifact"
   ]
 }
