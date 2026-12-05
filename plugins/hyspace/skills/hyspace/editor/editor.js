@@ -6015,16 +6015,22 @@ document.getElementById("hyspace-app").outerHTML = "\u003cdiv class=\"app\">\n\n
     return b;
   }
   function rebuildProps() { propsSig = ""; scheduleProps(); }
+  // filled bars beside a guide line, like Figma's alignment icons
   var ALIGN_ICONS = {
-    left: '<path d="M4 3v18M8 7h10M8 14h6"></path>', hcenter: '<path d="M12 3v18M6 7h12M8 14h8"></path>', right: '<path d="M20 3v18M6 7h10M10 14h6"></path>',
-    top: '<path d="M3 4h18M7 8v10M14 8v6"></path>', vcenter: '<path d="M3 12h18M7 6v12M14 8v8"></path>', bottom: '<path d="M3 20h18M7 6v10M14 10v6"></path>',
-    dh: '<path d="M4 4v16M20 4v16M10 8v8M14 8v8"></path>', dv: '<path d="M4 4h16M4 20h16M8 10h8M8 14h8"></path>'
+    left: '<rect x="3" y="3" width="1.8" height="18" rx="0.9"></rect><rect x="7" y="6" width="12" height="4.5" rx="1.5"></rect><rect x="7" y="13.5" width="7" height="4.5" rx="1.5"></rect>',
+    hcenter: '<rect x="11.1" y="3" width="1.8" height="18" rx="0.9"></rect><rect x="5" y="6" width="14" height="4.5" rx="1.5"></rect><rect x="8" y="13.5" width="8" height="4.5" rx="1.5"></rect>',
+    right: '<rect x="19.2" y="3" width="1.8" height="18" rx="0.9"></rect><rect x="5" y="6" width="12" height="4.5" rx="1.5"></rect><rect x="10" y="13.5" width="7" height="4.5" rx="1.5"></rect>',
+    top: '<rect x="3" y="3" width="18" height="1.8" rx="0.9"></rect><rect x="6" y="7" width="4.5" height="12" rx="1.5"></rect><rect x="13.5" y="7" width="4.5" height="7" rx="1.5"></rect>',
+    vcenter: '<rect x="3" y="11.1" width="18" height="1.8" rx="0.9"></rect><rect x="6" y="5" width="4.5" height="14" rx="1.5"></rect><rect x="13.5" y="8" width="4.5" height="8" rx="1.5"></rect>',
+    bottom: '<rect x="3" y="19.2" width="18" height="1.8" rx="0.9"></rect><rect x="6" y="5" width="4.5" height="12" rx="1.5"></rect><rect x="13.5" y="10" width="4.5" height="7" rx="1.5"></rect>',
+    dh: '<rect x="3" y="3" width="1.8" height="18" rx="0.9"></rect><rect x="19.2" y="3" width="1.8" height="18" rx="0.9"></rect><rect x="9.75" y="6" width="4.5" height="12" rx="1.5"></rect>',
+    dv: '<rect x="3" y="3" width="18" height="1.8" rx="0.9"></rect><rect x="3" y="19.2" width="18" height="1.8" rx="0.9"></rect><rect x="6" y="9.75" width="12" height="4.5" rx="1.5"></rect>'
   };
   function iconBtn(row, key, label, onClick, disabled) {
     var b = document.createElement("button");
     b.type = "button"; b.className = "picon"; b.title = label; b.setAttribute("aria-label", label);
     b.disabled = !canWrite || !!disabled;
-    b.innerHTML = '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true">' + ALIGN_ICONS[key] + '</svg>';
+    b.innerHTML = '<svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">' + ALIGN_ICONS[key] + '</svg>';
     b.addEventListener("click", onClick);
     row.appendChild(b);
   }
@@ -8627,7 +8633,7 @@ document.getElementById("hyspace-app").outerHTML = "\u003cdiv class=\"app\">\n\n
   // Both are stamped when the page is published (a copy straight from git has neither):
   // HYSPACE_VERSION is the release number, HYSPACE_BUILD the date and commit it was built from
   var HYSPACE_VERSION = "0.0.3";
-  var HYSPACE_BUILD = "2026.12.05 (42e6440)";
+  var HYSPACE_BUILD = "2026.12.05 (397f712)";
   var appMenu = document.getElementById("appmenu"), appMenuBtn = null;
   var update = { checked: false, found: [], newest: null, busy: false, error: "" };   // found: releases newer than this one, newest last
   function checkForUpdate() {}
