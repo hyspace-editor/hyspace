@@ -3396,7 +3396,7 @@ document.getElementById("hyspace-app").outerHTML = "\u003cdiv class=\"app\">\n\n
   function applyTokenColor(v) {
     var list = selectedForTokens();
     if (!canWrite) return;
-    if (!list.length) { setHint("Select layers, then pick a colour to apply it"); return; }
+    if (!list.length) { setHint("Select layers, then pick a color to apply it"); return; }
     list.forEach(function (el) {
       var k = el._data.kind, tn = textNodesOf(el);
       if (k === "frame" && tn.length) tn.forEach(function (n) { setNodeStyle(el, n, { color: v }); });
@@ -3449,7 +3449,7 @@ document.getElementById("hyspace-app").outerHTML = "\u003cdiv class=\"app\">\n\n
     tokensList.textContent = "";
     if (tokenFamilies && tokenFamilies.length) {
       var ds = document.createElement("div"); ds.className = "tk-sec";
-      tkHead(ds, tokenFamilies.title || "Design system", "colour tokens");
+      tkHead(ds, tokenFamilies.title || "Design system", "color tokens");
       tokenFamilies.forEach(function (fam) {
         var f = document.createElement("div"); f.className = "tk-fam"; f.textContent = fam.name; ds.appendChild(f);
         fam.colors.forEach(function (c) { tkColorRow(ds, c.hex, c.name.replace(/^--color-/, ""), c.hex.toUpperCase()); });
@@ -3457,15 +3457,15 @@ document.getElementById("hyspace-app").outerHTML = "\u003cdiv class=\"app\">\n\n
       tokensList.appendChild(ds);
     }
     var cs = document.createElement("div"); cs.className = "tk-sec";
-    tkHead(cs, "Colours", "in this file");
-    if (!ft.colors.length) { var n1 = document.createElement("div"); n1.className = "tk-note"; n1.textContent = "No colours yet."; cs.appendChild(n1); }
+    tkHead(cs, "Colors");
+    if (!ft.colors.length) { var n1 = document.createElement("div"); n1.className = "tk-note"; n1.textContent = "No colors yet."; cs.appendChild(n1); }
     ft.colors.forEach(function (c) {
       var x = colorParse(c.v), hex = colorHex6(x).toUpperCase() + (x.a < 1 ? " · " + Math.round(x.a * 100) + "%" : "");
-      tkColorRow(cs, c.v, hex, String(c.count));
+      tkColorRow(cs, c.v, hex);
     });
     tokensList.appendChild(cs);
     var ts = document.createElement("div"); ts.className = "tk-sec";
-    tkHead(ts, "Text styles", "in this file");
+    tkHead(ts, "Text styles");
     if (!ft.styles.length) { var n2 = document.createElement("div"); n2.className = "tk-note"; n2.textContent = "No text yet."; ts.appendChild(n2); }
     ft.styles.forEach(function (t) {
       var b = document.createElement("button"); b.type = "button"; b.className = "tk-row tall"; b.disabled = !canWrite;
@@ -3476,15 +3476,14 @@ document.getElementById("hyspace-app").outerHTML = "\u003cdiv class=\"app\">\n\n
       var sm = document.createElement("small");
       sm.textContent = r1(t.size) + " / " + (typeof t.lh === "number" ? r1(t.lh) : "auto") + " · " + t.weight + (t.ls ? " · " + t.ls : "");
       nm.appendChild(sm);
-      var vv = document.createElement("span"); vv.className = "tk-val"; vv.textContent = String(t.count);
-      b.appendChild(ag); b.appendChild(nm); b.appendChild(vv);
+      b.appendChild(ag); b.appendChild(nm);
       b.title = canWrite ? "Apply this text style to the selected text" : "";
       b.addEventListener("click", function () { applyTextStyle(t); });
       ts.appendChild(b);
     });
     tokensList.appendChild(ts);
     var note = document.createElement("div"); note.className = "tk-note";
-    note.textContent = canWrite ? "Select layers, then click a colour or text style to apply it." : "View only.";
+    note.textContent = canWrite ? "Select layers, then click a color or text style to apply it." : "View only.";
     tokensList.appendChild(note);
     tokensList.scrollTop = top;
   }
@@ -8628,7 +8627,7 @@ document.getElementById("hyspace-app").outerHTML = "\u003cdiv class=\"app\">\n\n
   // Both are stamped when the page is published (a copy straight from git has neither):
   // HYSPACE_VERSION is the release number, HYSPACE_BUILD the date and commit it was built from
   var HYSPACE_VERSION = "0.0.3";
-  var HYSPACE_BUILD = "2026.12.05 (9dea66e)";
+  var HYSPACE_BUILD = "2026.12.05 (42e6440)";
   var appMenu = document.getElementById("appmenu"), appMenuBtn = null;
   var update = { checked: false, found: [], newest: null, busy: false, error: "" };   // found: releases newer than this one, newest last
   function checkForUpdate() {}

@@ -1,7 +1,7 @@
 {
   "name": "hyspace",
   "displayName": "Hyspace",
-  "version": "0.4.1",
+  "version": "0.4.2",
   "description": "A free, precision design canvas for Claude. Frames, auto layout and pixel-sharp editing tools, with working prototypes Claude builds right beside your designs.",
   "author": {
     "name": "Hyspace",
