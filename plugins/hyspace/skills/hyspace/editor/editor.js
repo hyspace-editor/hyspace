@@ -1,5 +1,5 @@
 // Hyspace 0.0.3, built from index.html (scripts/build.mjs)
-document.getElementById("hyspace-app").outerHTML = "\u003cdiv class=\"app\">\n\n  \u003cdiv class=\"main\">\n\n    \u003caside class=\"layers layers-left\" id=\"layers\" aria-label=\"Layers\">\n      \u003cdiv class=\"side-head\">\n        \u003c!-- Hyspace mark: a pixel \"h\": a column of three squares, a bar across the middle, a square at bottom right -->\n        \u003cbutton type=\"button\" class=\"logo-btn\" aria-haspopup=\"menu\" aria-expanded=\"false\" aria-controls=\"appmenu\" aria-label=\"Hyspace menu\" title=\"Hyspace\">\n          \u003csvg class=\"mark\" viewBox=\"0 0 24 24\" fill=\"currentColor\" aria-hidden=\"true\">\u003crect x=\"0.03\" y=\"0\" width=\"6.94\" height=\"7\" rx=\"1.56\">\u003c/rect>\u003crect x=\"0.03\" y=\"8.72\" width=\"6.94\" height=\"6.84\" rx=\"1.56\">\u003c/rect>\u003crect x=\"0.03\" y=\"17.16\" width=\"6.94\" height=\"6.84\" rx=\"1.56\">\u003c/rect>\u003crect x=\"0.03\" y=\"8.72\" width=\"23.94\" height=\"6.84\" rx=\"1.56\">\u003c/rect>\u003crect x=\"8.53\" y=\"8.72\" width=\"6.94\" height=\"6.84\" rx=\"0.63\">\u003c/rect>\u003crect x=\"17.03\" y=\"17.16\" width=\"6.94\" height=\"6.84\" rx=\"1.56\">\u003c/rect>\u003c/svg>\n        \u003c/button>\n        \u003cbutton type=\"button\" class=\"bar-btn side-toggle\" id=\"layers-toggle\" aria-controls=\"layers\" aria-label=\"Hide sidebar (&#8984;\\)\" title=\"Hide sidebar (&#8984;\\)\">\n          \u003csvg width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.7\" stroke-linejoin=\"round\" aria-hidden=\"true\">\u003crect x=\"3.5\" y=\"4.5\" width=\"17\" height=\"15\" rx=\"2.5\">\u003c/rect>\u003cpath d=\"M9.5 4.5v15\">\u003c/path>\u003c/svg>\n        \u003c/button>\n      \u003c/div>\n      \u003cdiv class=\"pages\" id=\"pages\">\n        \u003cdiv class=\"pages-head\">\n          \u003ch2 class=\"pages-title\">Pages\u003c/h2>\n          \u003cbutton type=\"button\" class=\"picon page-add\" id=\"page-add\" aria-label=\"Add page\" title=\"Add page\">\n            \u003csvg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" aria-hidden=\"true\">\u003cpath d=\"M12 5v14M5 12h14\">\u003c/path>\u003c/svg>\n          \u003c/button>\n        \u003c/div>\n        \u003cdiv class=\"pages-list\" id=\"pages-list\" role=\"listbox\" aria-label=\"Pages\">\u003c/div>\n      \u003c/div>\n      \u003cdiv class=\"side-tabs\" role=\"tablist\" aria-label=\"Sidebar\">\n        \u003cbutton type=\"button\" class=\"side-tab\" id=\"tab-layers\" role=\"tab\" aria-selected=\"true\" aria-controls=\"layers-list\">Layers\u003c/button>\n        \u003cbutton type=\"button\" class=\"side-tab\" id=\"tab-comps\" role=\"tab\" aria-selected=\"false\" aria-controls=\"comps-list\">Components\u003c/button>\n      \u003c/div>\n      \u003cdiv class=\"layers-list\" id=\"layers-list\" role=\"tree\" aria-label=\"Layers\">\u003c/div>\n      \u003cdiv class=\"comps-list\" id=\"comps-list\" role=\"tabpanel\" aria-label=\"Components\" hidden>\u003c/div>\n    \u003c/aside>\n\n    \u003csection class=\"surface\" id=\"surface\" aria-label=\"Drawing canvas\">\n      \u003cdiv class=\"boards can-copy\" id=\"boards\">\u003c/div>\n      \u003csvg id=\"art\" aria-hidden=\"true\">\u003cg id=\"world\">\u003c/g>\u003cg id=\"overlay\">\u003crect class=\"hov\" id=\"hov\" visibility=\"hidden\">\u003c/rect>\u003crect class=\"selp\" id=\"selp\" visibility=\"hidden\">\u003c/rect>\u003cg id=\"mboxes\">\u003c/g>\u003cg id=\"spc\">\u003c/g>\u003crect class=\"sel\" id=\"sel\" visibility=\"hidden\">\u003c/rect>\u003crect class=\"hdl\" data-h=\"nw\" visibility=\"hidden\">\u003c/rect>\u003crect class=\"hdl\" data-h=\"ne\" visibility=\"hidden\">\u003c/rect>\u003crect class=\"hdl\" data-h=\"sw\" visibility=\"hidden\">\u003c/rect>\u003crect class=\"hdl\" data-h=\"se\" visibility=\"hidden\">\u003c/rect>\u003crect class=\"marquee\" id=\"marquee\" visibility=\"hidden\">\u003c/rect>\u003c/g>\u003c/svg>\n      \u003cdiv class=\"size-tag\" id=\"size-tag\" hidden>\u003c/div>\n      \u003cdiv class=\"cursors\" id=\"cursors\" aria-hidden=\"true\">\u003c/div>\n      \u003cspan class=\"status\" id=\"status\" data-state=\"idle\" role=\"status\" aria-live=\"polite\">Connecting…\u003c/span>\n      \u003cspan class=\"here\" id=\"here\" hidden>\u003c/span>\n      \u003cdiv class=\"pagebar\" id=\"pagebar\" data-uncommentable hidden>\n        \u003cbutton type=\"button\" class=\"logo-btn\" aria-haspopup=\"menu\" aria-expanded=\"false\" aria-controls=\"appmenu\" aria-label=\"Hyspace menu\" title=\"Hyspace\">\n          \u003csvg class=\"mark\" viewBox=\"0 0 24 24\" fill=\"currentColor\" aria-hidden=\"true\">\u003crect x=\"0.03\" y=\"0\" width=\"6.94\" height=\"7\" rx=\"1.56\">\u003c/rect>\u003crect x=\"0.03\" y=\"8.72\" width=\"6.94\" height=\"6.84\" rx=\"1.56\">\u003c/rect>\u003crect x=\"0.03\" y=\"17.16\" width=\"6.94\" height=\"6.84\" rx=\"1.56\">\u003c/rect>\u003crect x=\"0.03\" y=\"8.72\" width=\"23.94\" height=\"6.84\" rx=\"1.56\">\u003c/rect>\u003crect x=\"8.53\" y=\"8.72\" width=\"6.94\" height=\"6.84\" rx=\"0.63\">\u003c/rect>\u003crect x=\"17.03\" y=\"17.16\" width=\"6.94\" height=\"6.84\" rx=\"1.56\">\u003c/rect>\u003c/svg>\n        \u003c/button>\n        \u003cbutton type=\"button\" class=\"pb-page\" id=\"pb-page\" aria-haspopup=\"menu\" aria-expanded=\"false\" aria-controls=\"pagemenu\" title=\"Pages\">\n          \u003cspan class=\"pb-name\" id=\"pb-name\">Page 1\u003c/span>\n          \u003csvg width=\"12\" height=\"12\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\">\u003cpath d=\"M6 9l6 6 6-6\">\u003c/path>\u003c/svg>\n        \u003c/button>\n        \u003cbutton type=\"button\" class=\"bar-btn\" id=\"pb-open\" aria-controls=\"layers\" aria-label=\"Show sidebar (&#8984;\\)\" title=\"Show sidebar (&#8984;\\)\">\n          \u003csvg width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.7\" stroke-linejoin=\"round\" aria-hidden=\"true\">\u003crect x=\"3.5\" y=\"4.5\" width=\"17\" height=\"15\" rx=\"2.5\">\u003c/rect>\u003cpath d=\"M9.5 4.5v15\">\u003c/path>\u003c/svg>\n        \u003c/button>\n      \u003c/div>\n      \u003cdiv class=\"pagemenu\" id=\"pagemenu\" role=\"menu\" aria-label=\"Pages\" data-uncommentable hidden>\u003c/div>\n      \u003cdiv class=\"empty\" id=\"empty\">\u003cp id=\"empty-text\">Loading saved drawings…\u003c/p>\u003c/div>\n      \u003cdiv class=\"picker\" id=\"picker\" role=\"dialog\" aria-label=\"Code layer templates\" hidden>\n        \u003cdiv class=\"picker-head\" id=\"picker-head\">Code layer\u003c/div>\n        \u003cinput class=\"picker-search\" id=\"picker-search\" type=\"search\" placeholder=\"Search templates\" aria-label=\"Search code layer templates\" spellcheck=\"false\" hidden>\n        \u003cdiv class=\"picker-list\" id=\"picker-list\" role=\"radiogroup\" aria-label=\"Code layer template\">\u003c/div>\n      \u003c/div>\n      \u003cnav class=\"rail\" aria-label=\"Tools\">\n        \u003cbutton type=\"button\" class=\"tool\" data-tool=\"select\" aria-pressed=\"true\" aria-label=\"Select and move (V)\" title=\"Select and move (V)\">\n          \u003csvg width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linejoin=\"round\" aria-hidden=\"true\">\u003cpath d=\"M6.48 5.18L18.21 10.47Q21.55 11.96 18.09 13L14.64 14.04Q13.26 14.38 13.04 15.64L12 19.09Q10.96 22.55 9.47 19.21L4.18 7.48Q2.69 3.69 6.48 5.18Z\">\u003c/path>\u003c/svg>\n        \u003c/button>\n        \u003cbutton type=\"button\" class=\"tool\" data-tool=\"hand\" aria-pressed=\"false\" aria-label=\"Hand: pan the canvas (H, or hold Space)\" title=\"Hand (H, or hold Space)\">\n          \u003csvg width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\">\u003cpath d=\"M8 13V5.5a1.5 1.5 0 0 1 3 0V10.5\">\u003c/path>\u003cpath d=\"M11 10.5V4a1.5 1.5 0 0 1 3 0v6.5\">\u003c/path>\u003cpath d=\"M14 10.5V5.5a1.5 1.5 0 0 1 3 0V12\">\u003c/path>\u003cpath d=\"M17 8a1.5 1.5 0 0 1 3 0V15a6 6 0 0 1-6 6h-1.5a6 6 0 0 1-4.9-2.5L4.4 14a1.6 1.6 0 0 1 2.5-2l1.1 1.3\">\u003c/path>\u003c/svg>\n        \u003c/button>\n        \u003cspan class=\"sep\" aria-hidden=\"true\">\u003c/span>\n        \u003cbutton type=\"button\" class=\"tool\" data-tool=\"text\" aria-pressed=\"false\" aria-label=\"Text: click to type (T)\" title=\"Text (T)\">\n          \u003csvg width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" aria-hidden=\"true\">\u003cpath d=\"M5 6.5V5h14v1.5\">\u003c/path>\u003cpath d=\"M12 5v14\">\u003c/path>\u003cpath d=\"M9.5 19h5\">\u003c/path>\u003c/svg>\n        \u003c/button>\n        \u003cbutton type=\"button\" class=\"tool\" data-tool=\"container\" aria-pressed=\"false\" aria-label=\"Frame: drag to draw a frame (F)\" title=\"Frame (F)\">\n          \u003csvg width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" aria-hidden=\"true\">\u003cpath d=\"M7 3v18M17 3v18M3 7h18M3 17h18\">\u003c/path>\u003c/svg>\n        \u003c/button>\n        \u003cbutton type=\"button\" class=\"tool\" data-tool=\"pencil\" aria-pressed=\"false\" aria-label=\"Pencil (Shift+P)\" title=\"Pencil (Shift+P)\">\n          \u003csvg width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\">\u003cpath d=\"M4 20l1-4L16.5 4.5a2.1 2.1 0 0 1 3 3L8 19l-4 1z\">\u003c/path>\u003cpath d=\"M14.5 6.5l3 3\">\u003c/path>\u003c/svg>\n        \u003c/button>\n        \u003cbutton type=\"button\" class=\"tool\" data-tool=\"pen\" aria-pressed=\"false\" aria-label=\"Pen (P)\" title=\"Pen (P)\">\n          \u003csvg width=\"20\" height=\"20\" viewBox=\"-3 -3 30 30\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\">\u003cpath d=\"M12 19l7-7 3 3-7 7-3-3z\">\u003c/path>\u003cpath d=\"M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z\">\u003c/path>\u003cpath d=\"M2 2l7.6 7.6\">\u003c/path>\u003ccircle cx=\"11\" cy=\"11\" r=\"2\">\u003c/circle>\u003c/svg>\n        \u003c/button>\n        \u003cbutton type=\"button\" class=\"tool\" data-tool=\"shape\" id=\"shape-tool\" aria-pressed=\"false\" aria-haspopup=\"menu\" aria-expanded=\"false\" aria-controls=\"shape-pop\" aria-label=\"Shapes: rectangle (R)\" title=\"Shapes\">\n          \u003csvg width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linejoin=\"round\" aria-hidden=\"true\">\u003crect x=\"4\" y=\"6\" width=\"16\" height=\"12\" rx=\"1.5\">\u003c/rect>\u003c/svg>\n        \u003c/button>\n        \u003cdiv class=\"shape-pop\" id=\"shape-pop\" role=\"menu\" aria-label=\"Shapes\" hidden>\n          \u003cbutton type=\"button\" class=\"shape-pick\" role=\"menuitemradio\" aria-checked=\"false\" data-pick=\"rect\" aria-label=\"Rectangle (R)\" title=\"Rectangle (R)\">\u003csvg width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linejoin=\"round\" aria-hidden=\"true\">\u003crect x=\"4\" y=\"6\" width=\"16\" height=\"12\" rx=\"1.5\">\u003c/rect>\u003c/svg>\u003c/button>\n          \u003cbutton type=\"button\" class=\"shape-pick\" role=\"menuitemradio\" aria-checked=\"false\" data-pick=\"ellipse\" aria-label=\"Ellipse (O)\" title=\"Ellipse (O)\">\u003csvg width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" aria-hidden=\"true\">\u003cellipse cx=\"12\" cy=\"12\" rx=\"8\" ry=\"6.5\">\u003c/ellipse>\u003c/svg>\u003c/button>\n          \u003cspan class=\"sep\" aria-hidden=\"true\">\u003c/span>\n          \u003cbutton type=\"button\" class=\"shape-pick\" role=\"menuitemradio\" aria-checked=\"false\" data-pick=\"arrow\" aria-label=\"Arrow (Shift+L)\" title=\"Arrow (Shift+L)\">\u003csvg width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\">\u003cpath d=\"M5 19L19 5M10 5h9v9\">\u003c/path>\u003c/svg>\u003c/button>\n          \u003cbutton type=\"button\" class=\"shape-pick\" role=\"menuitemradio\" aria-checked=\"false\" data-pick=\"line\" aria-label=\"Line (L)\" title=\"Line (L)\">\u003csvg width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" aria-hidden=\"true\">\u003cpath d=\"M5 19L19 5\">\u003c/path>\u003c/svg>\u003c/button>\n        \u003c/div>\n      \u003c/nav>\n    \u003c/section>\n\n    \u003caside class=\"layers props-pane\" id=\"props-pane\" aria-label=\"Properties\">\n      \u003cdiv class=\"props-top\">\n        \u003ca class=\"feedback-link\" href=\"https://hyspace.com/feedback\" target=\"_blank\" rel=\"noopener noreferrer\">Feedback\u003c/a>\n        \u003cbutton type=\"button\" class=\"zoom-btn\" id=\"zoom-btn\" aria-haspopup=\"menu\" aria-expanded=\"false\" aria-controls=\"zoommenu\" title=\"Zoom\">\n          \u003cspan id=\"zoom-pct\">100%\u003c/span>\n          \u003csvg width=\"12\" height=\"12\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\">\u003cpath d=\"M6 9l6 6 6-6\">\u003c/path>\u003c/svg>\n        \u003c/button>\n        \u003cdiv class=\"zoommenu\" id=\"zoommenu\" role=\"menu\" aria-label=\"Zoom\" hidden>\n          \u003cbutton type=\"button\" class=\"pm-item\" role=\"menuitem\" id=\"zoom-in\">\u003cspan>Zoom in\u003c/span>\u003ckbd>+\u003c/kbd>\u003c/button>\n          \u003cbutton type=\"button\" class=\"pm-item\" role=\"menuitem\" id=\"zoom-out\">\u003cspan>Zoom out\u003c/span>\u003ckbd>&minus;\u003c/kbd>\u003c/button>\n          \u003cbutton type=\"button\" class=\"pm-item\" role=\"menuitem\" id=\"zoom-reset\">\u003cspan>Zoom to 100%\u003c/span>\u003ckbd>0\u003c/kbd>\u003c/button>\n          \u003cbutton type=\"button\" class=\"pm-item\" role=\"menuitem\" id=\"zoom-fit\">\u003cspan>Zoom to fit\u003c/span>\u003ckbd>1\u003c/kbd>\u003c/button>\n        \u003c/div>\n      \u003c/div>\n      \u003csection class=\"props\" id=\"props\" aria-label=\"Properties\">\n        \u003cdiv class=\"props-head\" id=\"props-head\" hidden>Design\u003c/div>\n        \u003cdiv class=\"props-body\" id=\"props-body\">\u003c/div>\n      \u003c/section>\n    \u003c/aside>\n  \u003c/div>\n\u003c/div>\n\n\u003cdiv class=\"ctxmenu\" id=\"ctxmenu\" role=\"menu\" aria-label=\"Actions\" data-uncommentable hidden>\u003c/div>\n\u003cdiv class=\"ctxmenu appmenu\" id=\"appmenu\" role=\"menu\" aria-label=\"Hyspace\" data-uncommentable hidden>\u003c/div>";
+document.getElementById("hyspace-app").outerHTML = "\u003cdiv class=\"app\">\n\n  \u003cdiv class=\"main\">\n\n    \u003caside class=\"layers layers-left\" id=\"layers\" aria-label=\"Layers\">\n      \u003cdiv class=\"side-head\">\n        \u003c!-- Hyspace mark: a pixel \"h\": a column of three squares, a bar across the middle, a square at bottom right -->\n        \u003cbutton type=\"button\" class=\"logo-btn\" aria-haspopup=\"menu\" aria-expanded=\"false\" aria-controls=\"appmenu\" aria-label=\"Hyspace menu\" title=\"Hyspace\">\n          \u003csvg class=\"mark\" viewBox=\"0 0 24 24\" fill=\"currentColor\" aria-hidden=\"true\">\u003crect x=\"0.03\" y=\"0\" width=\"6.94\" height=\"7\" rx=\"1.56\">\u003c/rect>\u003crect x=\"0.03\" y=\"8.72\" width=\"6.94\" height=\"6.84\" rx=\"1.56\">\u003c/rect>\u003crect x=\"0.03\" y=\"17.16\" width=\"6.94\" height=\"6.84\" rx=\"1.56\">\u003c/rect>\u003crect x=\"0.03\" y=\"8.72\" width=\"23.94\" height=\"6.84\" rx=\"1.56\">\u003c/rect>\u003crect x=\"8.53\" y=\"8.72\" width=\"6.94\" height=\"6.84\" rx=\"0.63\">\u003c/rect>\u003crect x=\"17.03\" y=\"17.16\" width=\"6.94\" height=\"6.84\" rx=\"1.56\">\u003c/rect>\u003c/svg>\n        \u003c/button>\n        \u003cbutton type=\"button\" class=\"bar-btn side-toggle\" id=\"layers-toggle\" aria-controls=\"layers\" aria-label=\"Hide sidebar (&#8984;\\)\" title=\"Hide sidebar (&#8984;\\)\">\n          \u003csvg width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.7\" stroke-linejoin=\"round\" aria-hidden=\"true\">\u003crect x=\"3.5\" y=\"4.5\" width=\"17\" height=\"15\" rx=\"2.5\">\u003c/rect>\u003cpath d=\"M9.5 4.5v15\">\u003c/path>\u003c/svg>\n        \u003c/button>\n      \u003c/div>\n      \u003cdiv class=\"side-tabs\" role=\"tablist\" aria-label=\"Sidebar\">\n        \u003cbutton type=\"button\" class=\"side-tab\" id=\"tab-file\" role=\"tab\" aria-selected=\"true\" aria-controls=\"file-panel\">File\u003c/button>\n        \u003cbutton type=\"button\" class=\"side-tab\" id=\"tab-comps\" role=\"tab\" aria-selected=\"false\" aria-controls=\"comps-list\">Components\u003c/button>\n        \u003cbutton type=\"button\" class=\"side-tab\" id=\"tab-tokens\" role=\"tab\" aria-selected=\"false\" aria-controls=\"tokens-list\">Tokens\u003c/button>\n      \u003c/div>\n      \u003cdiv class=\"file-panel\" id=\"file-panel\" role=\"tabpanel\" aria-labelledby=\"tab-file\">\n      \u003cdiv class=\"pages\" id=\"pages\">\n        \u003cdiv class=\"pages-head\">\n          \u003ch2 class=\"pages-title\">Pages\u003c/h2>\n          \u003cbutton type=\"button\" class=\"picon page-add\" id=\"page-add\" aria-label=\"Add page\" title=\"Add page\">\n            \u003csvg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" aria-hidden=\"true\">\u003cpath d=\"M12 5v14M5 12h14\">\u003c/path>\u003c/svg>\n          \u003c/button>\n        \u003c/div>\n        \u003cdiv class=\"pages-list\" id=\"pages-list\" role=\"listbox\" aria-label=\"Pages\">\u003c/div>\n      \u003c/div>\n      \u003cdiv class=\"layers-list\" id=\"layers-list\" role=\"tree\" aria-label=\"Layers\">\u003c/div>\n      \u003c/div>\n      \u003cdiv class=\"comps-list\" id=\"comps-list\" role=\"tabpanel\" aria-labelledby=\"tab-comps\" hidden>\u003c/div>\n      \u003cdiv class=\"tokens-list\" id=\"tokens-list\" role=\"tabpanel\" aria-labelledby=\"tab-tokens\" hidden>\u003c/div>\n    \u003c/aside>\n\n    \u003csection class=\"surface\" id=\"surface\" aria-label=\"Drawing canvas\">\n      \u003cdiv class=\"boards can-copy\" id=\"boards\">\u003c/div>\n      \u003csvg id=\"art\" aria-hidden=\"true\">\u003cg id=\"world\">\u003c/g>\u003cg id=\"overlay\">\u003crect class=\"hov\" id=\"hov\" visibility=\"hidden\">\u003c/rect>\u003crect class=\"selp\" id=\"selp\" visibility=\"hidden\">\u003c/rect>\u003cg id=\"mboxes\">\u003c/g>\u003cg id=\"spc\">\u003c/g>\u003crect class=\"sel\" id=\"sel\" visibility=\"hidden\">\u003c/rect>\u003crect class=\"hdl\" data-h=\"nw\" visibility=\"hidden\">\u003c/rect>\u003crect class=\"hdl\" data-h=\"ne\" visibility=\"hidden\">\u003c/rect>\u003crect class=\"hdl\" data-h=\"sw\" visibility=\"hidden\">\u003c/rect>\u003crect class=\"hdl\" data-h=\"se\" visibility=\"hidden\">\u003c/rect>\u003crect class=\"marquee\" id=\"marquee\" visibility=\"hidden\">\u003c/rect>\u003c/g>\u003c/svg>\n      \u003cdiv class=\"size-tag\" id=\"size-tag\" hidden>\u003c/div>\n      \u003cdiv class=\"cursors\" id=\"cursors\" aria-hidden=\"true\">\u003c/div>\n      \u003cspan class=\"status\" id=\"status\" data-state=\"idle\" role=\"status\" aria-live=\"polite\">Connecting…\u003c/span>\n      \u003cspan class=\"here\" id=\"here\" hidden>\u003c/span>\n      \u003cdiv class=\"pagebar\" id=\"pagebar\" data-uncommentable hidden>\n        \u003cbutton type=\"button\" class=\"logo-btn\" aria-haspopup=\"menu\" aria-expanded=\"false\" aria-controls=\"appmenu\" aria-label=\"Hyspace menu\" title=\"Hyspace\">\n          \u003csvg class=\"mark\" viewBox=\"0 0 24 24\" fill=\"currentColor\" aria-hidden=\"true\">\u003crect x=\"0.03\" y=\"0\" width=\"6.94\" height=\"7\" rx=\"1.56\">\u003c/rect>\u003crect x=\"0.03\" y=\"8.72\" width=\"6.94\" height=\"6.84\" rx=\"1.56\">\u003c/rect>\u003crect x=\"0.03\" y=\"17.16\" width=\"6.94\" height=\"6.84\" rx=\"1.56\">\u003c/rect>\u003crect x=\"0.03\" y=\"8.72\" width=\"23.94\" height=\"6.84\" rx=\"1.56\">\u003c/rect>\u003crect x=\"8.53\" y=\"8.72\" width=\"6.94\" height=\"6.84\" rx=\"0.63\">\u003c/rect>\u003crect x=\"17.03\" y=\"17.16\" width=\"6.94\" height=\"6.84\" rx=\"1.56\">\u003c/rect>\u003c/svg>\n        \u003c/button>\n        \u003cbutton type=\"button\" class=\"pb-page\" id=\"pb-page\" aria-haspopup=\"menu\" aria-expanded=\"false\" aria-controls=\"pagemenu\" title=\"Pages\">\n          \u003cspan class=\"pb-name\" id=\"pb-name\">Page 1\u003c/span>\n          \u003csvg width=\"12\" height=\"12\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\">\u003cpath d=\"M6 9l6 6 6-6\">\u003c/path>\u003c/svg>\n        \u003c/button>\n        \u003cbutton type=\"button\" class=\"bar-btn\" id=\"pb-open\" aria-controls=\"layers\" aria-label=\"Show sidebar (&#8984;\\)\" title=\"Show sidebar (&#8984;\\)\">\n          \u003csvg width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.7\" stroke-linejoin=\"round\" aria-hidden=\"true\">\u003crect x=\"3.5\" y=\"4.5\" width=\"17\" height=\"15\" rx=\"2.5\">\u003c/rect>\u003cpath d=\"M9.5 4.5v15\">\u003c/path>\u003c/svg>\n        \u003c/button>\n      \u003c/div>\n      \u003cdiv class=\"pagemenu\" id=\"pagemenu\" role=\"menu\" aria-label=\"Pages\" data-uncommentable hidden>\u003c/div>\n      \u003cdiv class=\"empty\" id=\"empty\">\u003cp id=\"empty-text\">Loading saved drawings…\u003c/p>\u003c/div>\n      \u003cdiv class=\"picker\" id=\"picker\" role=\"dialog\" aria-label=\"Code layer templates\" hidden>\n        \u003cdiv class=\"picker-head\" id=\"picker-head\">Code layer\u003c/div>\n        \u003cinput class=\"picker-search\" id=\"picker-search\" type=\"search\" placeholder=\"Search templates\" aria-label=\"Search code layer templates\" spellcheck=\"false\" hidden>\n        \u003cdiv class=\"picker-list\" id=\"picker-list\" role=\"radiogroup\" aria-label=\"Code layer template\">\u003c/div>\n      \u003c/div>\n      \u003cnav class=\"rail\" aria-label=\"Tools\">\n        \u003cbutton type=\"button\" class=\"tool\" data-tool=\"select\" aria-pressed=\"true\" aria-label=\"Select and move (V)\" title=\"Select and move (V)\">\n          \u003csvg width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linejoin=\"round\" aria-hidden=\"true\">\u003cpath d=\"M6.48 5.18L18.21 10.47Q21.55 11.96 18.09 13L14.64 14.04Q13.26 14.38 13.04 15.64L12 19.09Q10.96 22.55 9.47 19.21L4.18 7.48Q2.69 3.69 6.48 5.18Z\">\u003c/path>\u003c/svg>\n        \u003c/button>\n        \u003cbutton type=\"button\" class=\"tool\" data-tool=\"hand\" aria-pressed=\"false\" aria-label=\"Hand: pan the canvas (H, or hold Space)\" title=\"Hand (H, or hold Space)\">\n          \u003csvg width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\">\u003cpath d=\"M8 13V5.5a1.5 1.5 0 0 1 3 0V10.5\">\u003c/path>\u003cpath d=\"M11 10.5V4a1.5 1.5 0 0 1 3 0v6.5\">\u003c/path>\u003cpath d=\"M14 10.5V5.5a1.5 1.5 0 0 1 3 0V12\">\u003c/path>\u003cpath d=\"M17 8a1.5 1.5 0 0 1 3 0V15a6 6 0 0 1-6 6h-1.5a6 6 0 0 1-4.9-2.5L4.4 14a1.6 1.6 0 0 1 2.5-2l1.1 1.3\">\u003c/path>\u003c/svg>\n        \u003c/button>\n        \u003cspan class=\"sep\" aria-hidden=\"true\">\u003c/span>\n        \u003cbutton type=\"button\" class=\"tool\" data-tool=\"text\" aria-pressed=\"false\" aria-label=\"Text: click to type (T)\" title=\"Text (T)\">\n          \u003csvg width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" aria-hidden=\"true\">\u003cpath d=\"M5 6.5V5h14v1.5\">\u003c/path>\u003cpath d=\"M12 5v14\">\u003c/path>\u003cpath d=\"M9.5 19h5\">\u003c/path>\u003c/svg>\n        \u003c/button>\n        \u003cbutton type=\"button\" class=\"tool\" data-tool=\"container\" aria-pressed=\"false\" aria-label=\"Frame: drag to draw a frame (F)\" title=\"Frame (F)\">\n          \u003csvg width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" aria-hidden=\"true\">\u003cpath d=\"M7 3v18M17 3v18M3 7h18M3 17h18\">\u003c/path>\u003c/svg>\n        \u003c/button>\n        \u003cbutton type=\"button\" class=\"tool\" data-tool=\"pencil\" aria-pressed=\"false\" aria-label=\"Pencil (Shift+P)\" title=\"Pencil (Shift+P)\">\n          \u003csvg width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\">\u003cpath d=\"M4 20l1-4L16.5 4.5a2.1 2.1 0 0 1 3 3L8 19l-4 1z\">\u003c/path>\u003cpath d=\"M14.5 6.5l3 3\">\u003c/path>\u003c/svg>\n        \u003c/button>\n        \u003cbutton type=\"button\" class=\"tool\" data-tool=\"pen\" aria-pressed=\"false\" aria-label=\"Pen (P)\" title=\"Pen (P)\">\n          \u003csvg width=\"20\" height=\"20\" viewBox=\"-3 -3 30 30\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\">\u003cpath d=\"M12 19l7-7 3 3-7 7-3-3z\">\u003c/path>\u003cpath d=\"M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z\">\u003c/path>\u003cpath d=\"M2 2l7.6 7.6\">\u003c/path>\u003ccircle cx=\"11\" cy=\"11\" r=\"2\">\u003c/circle>\u003c/svg>\n        \u003c/button>\n        \u003cbutton type=\"button\" class=\"tool\" data-tool=\"shape\" id=\"shape-tool\" aria-pressed=\"false\" aria-haspopup=\"menu\" aria-expanded=\"false\" aria-controls=\"shape-pop\" aria-label=\"Shapes: rectangle (R)\" title=\"Shapes\">\n          \u003csvg width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linejoin=\"round\" aria-hidden=\"true\">\u003crect x=\"4\" y=\"6\" width=\"16\" height=\"12\" rx=\"1.5\">\u003c/rect>\u003c/svg>\n        \u003c/button>\n        \u003cdiv class=\"shape-pop\" id=\"shape-pop\" role=\"menu\" aria-label=\"Shapes\" hidden>\n          \u003cbutton type=\"button\" class=\"shape-pick\" role=\"menuitemradio\" aria-checked=\"false\" data-pick=\"rect\" aria-label=\"Rectangle (R)\" title=\"Rectangle (R)\">\u003csvg width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linejoin=\"round\" aria-hidden=\"true\">\u003crect x=\"4\" y=\"6\" width=\"16\" height=\"12\" rx=\"1.5\">\u003c/rect>\u003c/svg>\u003c/button>\n          \u003cbutton type=\"button\" class=\"shape-pick\" role=\"menuitemradio\" aria-checked=\"false\" data-pick=\"ellipse\" aria-label=\"Ellipse (O)\" title=\"Ellipse (O)\">\u003csvg width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" aria-hidden=\"true\">\u003cellipse cx=\"12\" cy=\"12\" rx=\"8\" ry=\"6.5\">\u003c/ellipse>\u003c/svg>\u003c/button>\n          \u003cspan class=\"sep\" aria-hidden=\"true\">\u003c/span>\n          \u003cbutton type=\"button\" class=\"shape-pick\" role=\"menuitemradio\" aria-checked=\"false\" data-pick=\"arrow\" aria-label=\"Arrow (Shift+L)\" title=\"Arrow (Shift+L)\">\u003csvg width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\">\u003cpath d=\"M5 19L19 5M10 5h9v9\">\u003c/path>\u003c/svg>\u003c/button>\n          \u003cbutton type=\"button\" class=\"shape-pick\" role=\"menuitemradio\" aria-checked=\"false\" data-pick=\"line\" aria-label=\"Line (L)\" title=\"Line (L)\">\u003csvg width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" aria-hidden=\"true\">\u003cpath d=\"M5 19L19 5\">\u003c/path>\u003c/svg>\u003c/button>\n        \u003c/div>\n      \u003c/nav>\n    \u003c/section>\n\n    \u003caside class=\"layers props-pane\" id=\"props-pane\" aria-label=\"Properties\">\n      \u003cdiv class=\"props-top\">\n        \u003ca class=\"feedback-link\" href=\"https://hyspace.com/feedback\" target=\"_blank\" rel=\"noopener noreferrer\">Feedback\u003c/a>\n        \u003cbutton type=\"button\" class=\"zoom-btn\" id=\"zoom-btn\" aria-haspopup=\"menu\" aria-expanded=\"false\" aria-controls=\"zoommenu\" title=\"Zoom\">\n          \u003cspan id=\"zoom-pct\">100%\u003c/span>\n          \u003csvg width=\"12\" height=\"12\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\">\u003cpath d=\"M6 9l6 6 6-6\">\u003c/path>\u003c/svg>\n        \u003c/button>\n        \u003cdiv class=\"zoommenu\" id=\"zoommenu\" role=\"menu\" aria-label=\"Zoom\" hidden>\n          \u003cbutton type=\"button\" class=\"pm-item\" role=\"menuitem\" id=\"zoom-in\">\u003cspan>Zoom in\u003c/span>\u003ckbd>+\u003c/kbd>\u003c/button>\n          \u003cbutton type=\"button\" class=\"pm-item\" role=\"menuitem\" id=\"zoom-out\">\u003cspan>Zoom out\u003c/span>\u003ckbd>&minus;\u003c/kbd>\u003c/button>\n          \u003cbutton type=\"button\" class=\"pm-item\" role=\"menuitem\" id=\"zoom-reset\">\u003cspan>Zoom to 100%\u003c/span>\u003ckbd>0\u003c/kbd>\u003c/button>\n          \u003cbutton type=\"button\" class=\"pm-item\" role=\"menuitem\" id=\"zoom-fit\">\u003cspan>Zoom to fit\u003c/span>\u003ckbd>1\u003c/kbd>\u003c/button>\n        \u003c/div>\n      \u003c/div>\n      \u003csection class=\"props\" id=\"props\" aria-label=\"Properties\">\n        \u003cdiv class=\"props-head\" id=\"props-head\" hidden>Design\u003c/div>\n        \u003cdiv class=\"props-body\" id=\"props-body\">\u003c/div>\n      \u003c/section>\n    \u003c/aside>\n  \u003c/div>\n\u003c/div>\n\n\u003cdiv class=\"ctxmenu\" id=\"ctxmenu\" role=\"menu\" aria-label=\"Actions\" data-uncommentable hidden>\u003c/div>\n\u003cdiv class=\"ctxmenu appmenu\" id=\"appmenu\" role=\"menu\" aria-label=\"Hyspace\" data-uncommentable hidden>\u003c/div>";
 (function () {
   var SVG = "http://www.w3.org/2000/svg";
   var WINDOW = 1000;              // the most one live query returns
@@ -86,7 +86,8 @@ document.getElementById("hyspace-app").outerHTML = "\u003cdiv class=\"app\">\n\n
     } catch (e) {}
     return null;
   }
-  cam = loadCamera(currentPage) || cam;
+  var startCam = loadCamera(currentPage);
+  cam = startCam || cam;
 
   var saveCamTimer = 0;
   function applyCamera() {
@@ -380,7 +381,7 @@ document.getElementById("hyspace-app").outerHTML = "\u003cdiv class=\"app\">\n\n
   var pageDocs = new Map();     // page id -> { name, order, createdAt, deleted }
   var pageList = [];            // [{ id, name, order }] in order
   var lastSnap = null;          // latest shapes snapshot, redrawn on a page switch
-  var fitOnRender = false;      // a page opened with no saved view: fit it once drawn
+  var fitOnRender = !startCam;  // a page opened with no saved view: fit it once drawn (a first visit too)
   var renamingPage = null, confirmingPage = null;
   var pagesEl = document.getElementById("pages");
   var pagesListEl = document.getElementById("pages-list");
@@ -3164,18 +3165,30 @@ document.getElementById("hyspace-app").outerHTML = "\u003cdiv class=\"app\">\n\n
     scheduleInstances(); propsSig = ""; scheduleProps();
   }
   // ---------- the Components tab: every main component on every page; drag one out to place an instance ----------
-  var compsList = document.getElementById("comps-list"), tabLayers = document.getElementById("tab-layers"), tabComps = document.getElementById("tab-comps");
+  var compsList = document.getElementById("comps-list"), filePanel = document.getElementById("file-panel"), tokensList = document.getElementById("tokens-list");
+  var SIDE_TABS = { file: document.getElementById("tab-file"), comps: document.getElementById("tab-comps"), tokens: document.getElementById("tab-tokens") };
   var compsQueued = false, compsSig = "";
   function showSideTab(which) {
-    var comps = which === "comps";
-    tabLayers.setAttribute("aria-selected", String(!comps)); tabComps.setAttribute("aria-selected", String(comps));
-    document.getElementById("layers-list").hidden = comps; compsList.hidden = !comps;
+    if (!SIDE_TABS[which]) which = "file";
+    Object.keys(SIDE_TABS).forEach(function (k) { SIDE_TABS[k].setAttribute("aria-selected", String(k === which)); SIDE_TABS[k].tabIndex = k === which ? 0 : -1; });
+    filePanel.hidden = which !== "file"; compsList.hidden = which !== "comps"; tokensList.hidden = which !== "tokens";
     try { localStorage.setItem("hyspace.sideTab", which); } catch (e) {}
-    if (comps) { compsSig = ""; renderComps(); }
+    if (which === "comps") { compsSig = ""; renderComps(); }
+    if (which === "tokens") { tokensSig = ""; renderTokens(); }
   }
-  tabLayers.addEventListener("click", function () { showSideTab("layers"); });
-  tabComps.addEventListener("click", function () { showSideTab("comps"); });
+  Object.keys(SIDE_TABS).forEach(function (k) {
+    SIDE_TABS[k].addEventListener("click", function () { showSideTab(k); });
+    // arrow keys move between the tabs, as in any tab list
+    SIDE_TABS[k].addEventListener("keydown", function (e) {
+      var order = Object.keys(SIDE_TABS), i = order.indexOf(k), d = e.key === "ArrowRight" ? 1 : e.key === "ArrowLeft" ? -1 : 0;
+      if (!d) return;
+      e.preventDefault(); e.stopPropagation();
+      var next = order[(i + d + order.length) % order.length];
+      showSideTab(next); SIDE_TABS[next].focus();
+    });
+  });
   function scheduleComps() {
+    scheduleTokens();
     if (compsQueued || compsList.hidden) return;
     compsQueued = true;
     setTimeout(function () { compsQueued = false; renderComps(); }, 120);
@@ -3338,7 +3351,144 @@ document.getElementById("hyspace-app").outerHTML = "\u003cdiv class=\"app\">\n\n
     if (!id) return;
     reorderAll(); syncInstances(); select(id);
   }
-  try { if (localStorage.getItem("hyspace.sideTab") === "comps") showSideTab("comps"); } catch (e) {}
+
+  // ---------- the Tokens tab: the design system's colours, and the colours and text styles this file uses.
+  // Clicking one applies it to the selected layers (fill, or text colour; a text style to text layers).
+  var tokensQueued = false, tokensSig = "";
+  function scheduleTokens() {
+    if (tokensQueued || tokensList.hidden) return;
+    tokensQueued = true;
+    setTimeout(function () { tokensQueued = false; renderTokens(); }, 200);
+  }
+  // every colour and text style in the file, with how many layers use each
+  function fileTokens() {
+    var colors = new Map(), styles = new Map();
+    function addColor(v) {
+      var c = colorParse(v); if (!c || c.a === 0) return;
+      var k = colorOut(c); colors.set(k, (colors.get(k) || 0) + 1);
+    }
+    allRecords().recs.forEach(function (d) {
+      if (d.instanceOf) return;   // an instance draws its main's layers
+      if (d.fillType !== "image" && d.fillType !== "gradient") addColor(d.fill);
+      addColor(d.stroke); addColor(d.color);
+      if (d.style) addColor(d.style["background-color"]);
+      (Array.isArray(d.nodes) ? d.nodes : []).forEach(function (n) {
+        if (!n || !n.s) return;
+        if (n.t === "text") {
+          addColor(n.s.color);
+          var size = parseFloat(n.s["font-size"]) || 16, weight = String(parseFloat(n.s["font-weight"]) || 400);
+          var lh = typeof n.lh === "number" ? n.lh : null, ls = n.s["letter-spacing"] && n.s["letter-spacing"] !== "normal" ? n.s["letter-spacing"] : "";
+          var key = [n.s["font-family"] || "", size, weight, n.s["font-style"] || "", lh, ls].join("|");
+          var e = styles.get(key);
+          if (e) e.count++;
+          else styles.set(key, { count: 1, family: n.s["font-family"] || "", size: size, weight: weight, italic: n.s["font-style"] === "italic", lh: lh, ls: ls });
+        } else addColor(n.s["background-color"]);
+      });
+    });
+    var cl = Array.from(colors, function (p) { return { v: p[0], count: p[1] }; }).sort(function (a, b) { return b.count - a.count; }).slice(0, 60);
+    var sl = Array.from(styles.values()).sort(function (a, b) { return b.size - a.size || b.count - a.count; }).slice(0, 40);
+    return { colors: cl, styles: sl };
+  }
+  function textNodesOf(el) { return (el._nodes || []).filter(function (n) { return n.t === "text"; }); }
+  function selectedForTokens() {
+    return selectedIds().map(function (id) { return els.get(id); }).filter(function (el) { return el && !el._virtual && el._data; });
+  }
+  function applyTokenColor(v) {
+    var list = selectedForTokens();
+    if (!canWrite) return;
+    if (!list.length) { setHint("Select layers, then pick a colour to apply it"); return; }
+    list.forEach(function (el) {
+      var k = el._data.kind, tn = textNodesOf(el);
+      if (k === "frame" && tn.length) tn.forEach(function (n) { setNodeStyle(el, n, { color: v }); });
+      else if (k === "line" || k === "path") commitLook(el, { color: v });
+      else if (k === "container" || k === "rect" || k === "ellipse") commitLook(el, { fill: v, fillType: null, style: styleWithout(el._data, BG_KEYS) });
+    });
+    propsSig = ""; scheduleProps();
+  }
+  function applyTextStyle(t) {
+    var list = selectedForTokens(), hit = 0;
+    if (!canWrite) return;
+    list.forEach(function (el) {
+      textNodesOf(el).forEach(function (n) {
+        var old = parseFloat(n.s && n.s["font-size"]) || 16, k = t.size / old;
+        if (isFinite(k) && k > 0 && !n.fw) { n.w = r1(n.w * k); }
+        if (typeof t.lh === "number") n.lh = t.lh; else delete n.lh;
+        n.h = r1(Math.max(n.h * (isFinite(k) && k > 0 ? k : 1), typeof n.lh === "number" ? n.lh : 0));
+        if (t.family) useGoogleFont(t.family);
+        setNodeStyle(el, n, { "font-family": t.family || null, "font-size": t.size + "px", "font-weight": t.weight, "font-style": t.italic ? "italic" : null, "letter-spacing": t.ls || null });
+        refitText(el, n);
+        hit++;
+      });
+    });
+    if (!hit) { setHint(list.length ? "Text styles apply to text layers" : "Select text layers, then pick a style to apply it"); return; }
+    propsSig = ""; scheduleProps();
+  }
+  function tkHead(parent, title, sub) {
+    var h = document.createElement("div"); h.className = "tk-head"; h.textContent = title;
+    if (sub) { var sm = document.createElement("small"); sm.textContent = sub; h.appendChild(sm); }
+    parent.appendChild(h);
+  }
+  function tkColorRow(parent, v, name, val) {
+    var b = document.createElement("button"); b.type = "button"; b.className = "tk-row"; b.disabled = !canWrite;
+    var c = colorParse(v), chip = document.createElement("span"); chip.className = "tk-chip";
+    var fillSpan = document.createElement("span"); fillSpan.style.background = colorCss(c); chip.appendChild(fillSpan);
+    var nm = document.createElement("span"); nm.className = "tk-name"; nm.textContent = name;
+    b.appendChild(chip); b.appendChild(nm);
+    if (val) { var vv = document.createElement("span"); vv.className = "tk-val"; vv.textContent = val; b.appendChild(vv); }
+    b.title = canWrite ? "Apply " + name + " to the selection" : name;
+    b.addEventListener("click", function () { applyTokenColor(colorOut(c)); });
+    parent.appendChild(b);
+  }
+  function renderTokens() {
+    if (tokensList.hidden) return;
+    var ft = fileTokens();
+    var sig = JSON.stringify([ft, tokenFamilies ? tokenFamilies.length : 0, canWrite]);
+    if (sig === tokensSig) return;
+    tokensSig = sig;
+    var top = tokensList.scrollTop;
+    tokensList.textContent = "";
+    if (tokenFamilies && tokenFamilies.length) {
+      var ds = document.createElement("div"); ds.className = "tk-sec";
+      tkHead(ds, tokenFamilies.title || "Design system", "colour tokens");
+      tokenFamilies.forEach(function (fam) {
+        var f = document.createElement("div"); f.className = "tk-fam"; f.textContent = fam.name; ds.appendChild(f);
+        fam.colors.forEach(function (c) { tkColorRow(ds, c.hex, c.name.replace(/^--color-/, ""), c.hex.toUpperCase()); });
+      });
+      tokensList.appendChild(ds);
+    }
+    var cs = document.createElement("div"); cs.className = "tk-sec";
+    tkHead(cs, "Colours", "in this file");
+    if (!ft.colors.length) { var n1 = document.createElement("div"); n1.className = "tk-note"; n1.textContent = "No colours yet."; cs.appendChild(n1); }
+    ft.colors.forEach(function (c) {
+      var x = colorParse(c.v), hex = colorHex6(x).toUpperCase() + (x.a < 1 ? " · " + Math.round(x.a * 100) + "%" : "");
+      tkColorRow(cs, c.v, hex, String(c.count));
+    });
+    tokensList.appendChild(cs);
+    var ts = document.createElement("div"); ts.className = "tk-sec";
+    tkHead(ts, "Text styles", "in this file");
+    if (!ft.styles.length) { var n2 = document.createElement("div"); n2.className = "tk-note"; n2.textContent = "No text yet."; ts.appendChild(n2); }
+    ft.styles.forEach(function (t) {
+      var b = document.createElement("button"); b.type = "button"; b.className = "tk-row tall"; b.disabled = !canWrite;
+      var ag = document.createElement("span"); ag.className = "tk-ag"; ag.textContent = "Ag";
+      ag.style.fontFamily = t.family || ""; ag.style.fontWeight = t.weight; ag.style.fontStyle = t.italic ? "italic" : "";
+      var nm = document.createElement("span"); nm.className = "tk-name";
+      nm.textContent = (fontName(t.family) || "Default") + (t.italic ? " Italic" : "");
+      var sm = document.createElement("small");
+      sm.textContent = r1(t.size) + " / " + (typeof t.lh === "number" ? r1(t.lh) : "auto") + " · " + t.weight + (t.ls ? " · " + t.ls : "");
+      nm.appendChild(sm);
+      var vv = document.createElement("span"); vv.className = "tk-val"; vv.textContent = String(t.count);
+      b.appendChild(ag); b.appendChild(nm); b.appendChild(vv);
+      b.title = canWrite ? "Apply this text style to the selected text" : "";
+      b.addEventListener("click", function () { applyTextStyle(t); });
+      ts.appendChild(b);
+    });
+    tokensList.appendChild(ts);
+    var note = document.createElement("div"); note.className = "tk-note";
+    note.textContent = canWrite ? "Select layers, then click a colour or text style to apply it." : "View only.";
+    tokensList.appendChild(note);
+    tokensList.scrollTop = top;
+  }
+  try { var savedTab = localStorage.getItem("hyspace.sideTab"); if (savedTab && savedTab !== "file") showSideTab(savedTab); } catch (e) {}
 
   // ---------- making components and instances ----------
   function compCount() { var n = 0; allRecords().recs.forEach(function (d) { if (d.component) n++; }); return n; }
@@ -6685,6 +6835,41 @@ document.getElementById("hyspace-app").outerHTML = "\u003cdiv class=\"app\">\n\n
     return true;
   }
 
+  // ---------- duplicates start blank ----------
+  // A canvas can ask that copies of it (claude.ai's Duplicate copies the database too) start empty:
+  // its database holds meta/canvas = { home: "<its artifact id>", blankCopies: true }. Opened in
+  // another artifact by someone who can edit, the copied layers and pages are deleted before the
+  // canvas is drawn, and the copy becomes its own home, so this happens once.
+  function ownArtifactId() {
+    var m = /^([0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12})\./i.exec(location.hostname || "");
+    return m ? m[1].toLowerCase() : null;
+  }
+  async function blankIfCopy(db) {
+    var me = ownArtifactId();
+    if (!me) return;
+    var metaRef = db.collection("meta").doc("canvas");
+    var meta = await metaRef.get();
+    var v = meta && meta.exists ? meta.data() : null;
+    if (!v || typeof v.home !== "string" || v.home.toLowerCase() === me) return;
+    if (!v.blankCopies) { await metaRef.set({ home: me }); return; }
+    var user = await window.claude.use("user");
+    if (user && (await user.can("data.write")) === false) return;   // a viewer of the copy: leave it for its editors
+    setStatus("saving", "Starting your copy blank…");
+    emptyText.textContent = "Starting your copy blank…";
+    for (var round = 0, more = true; more && round < 50; round++) {
+      var batch = []; more = false;
+      for (var c of ["shapes", "pages"]) {
+        var snap = await db.collection(c).limit(500).get();
+        if (snap.docs.length >= 500) more = true;
+        snap.docs.forEach(function (d) { batch.push(db.collection(c).doc(d.id)); });
+      }
+      for (var i = 0; i < batch.length; i += 12) await Promise.all(batch.slice(i, i + 12).map(function (r) { return r.delete(); }));
+    }
+    await metaRef.set({ home: me });
+    try { localStorage.removeItem(PAGE_KEY); } catch (e) {}
+    currentPage = DEFAULT_PAGE;
+  }
+
   // ---------- connect data, access and comments ----------
   (async function connect() {
     var hasClaude = window.claude && typeof window.claude.use === "function";
@@ -6698,6 +6883,7 @@ document.getElementById("hyspace-app").outerHTML = "\u003cdiv class=\"app\">\n\n
       if (!snapUsed) setStatus("idle", "Not saving here");
       updateCount();
     } else {
+      try { await blankIfCopy(db); } catch (e) { console.warn("Hyspace: couldn't start this copy blank", e); }
       watchPages(db);
       shapes = db.collection("shapes");
       // One query returns at most WINDOW documents: watch the oldest and the newest and merge them,
@@ -8033,6 +8219,7 @@ document.getElementById("hyspace-app").outerHTML = "\u003cdiv class=\"app\">\n\n
     updateCount();
     scheduleLayers();
     setMulti(keep);
+    propsSig = ""; scheduleProps();   // the panel shows the restored values
   }
   function undo() {
     // while the pen is drawing, undo takes back its last point (each press is a step, as in OpenPencil)
@@ -8441,7 +8628,7 @@ document.getElementById("hyspace-app").outerHTML = "\u003cdiv class=\"app\">\n\n
   // Both are stamped when the page is published (a copy straight from git has neither):
   // HYSPACE_VERSION is the release number, HYSPACE_BUILD the date and commit it was built from
   var HYSPACE_VERSION = "0.0.3";
-  var HYSPACE_BUILD = "2026.12.04 (80f7a23)";
+  var HYSPACE_BUILD = "2026.12.05 (9dea66e)";
   var appMenu = document.getElementById("appmenu"), appMenuBtn = null;
   var update = { checked: false, found: [], newest: null, busy: false, error: "" };   // found: releases newer than this one, newest last
   function checkForUpdate() {}

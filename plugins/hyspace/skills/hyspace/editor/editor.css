@@ -541,8 +541,31 @@
   /* The edition, when the page hosting the editor names one (self.HYSPACE_EDITION, e.g. the playground) */
   .edition { font-size: 11px; line-height: 1; color: var(--muted); background: var(--input); border-radius: 6px; padding: 4px 7px; white-space: nowrap; }
   .pages { flex-shrink: 0; border-bottom: 1px solid var(--line); padding-bottom: 6px; }
-  /* Layers / Components tabs under the pages */
-  .side-tabs { flex-shrink: 0; display: flex; gap: 2px; padding: 8px 8px 2px; }
+  /* File / Components / Tokens tabs at the top of the sidebar; File holds the pages and layers */
+  .side-tabs { flex-shrink: 0; display: flex; gap: 2px; padding: 8px 8px; border-bottom: 1px solid var(--line); }
+  .file-panel { flex: 1; min-height: 0; display: flex; flex-direction: column; }
+  .file-panel[hidden] { display: none; }
+  .tokens-list { flex: 1; min-height: 0; overflow: auto; padding: 4px 0 12px; }
+  .tokens-list[hidden] { display: none; }
+  .tk-sec { padding: 6px 0 4px; }
+  .tk-head { display: flex; align-items: baseline; gap: 6px; padding: 6px 16px 4px; font: 500 12px var(--font-ui); color: var(--heading); }
+  .tk-head small { font-weight: 400; color: var(--hint); font-size: 11px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .tk-fam { padding: 4px 16px 2px; font-size: 11px; color: var(--hint); text-transform: capitalize; }
+  .tk-row { display: flex; align-items: center; gap: 8px; width: 100%; height: 28px; padding: 0 16px; border: 0; background: none; text-align: left; font: 12px var(--font-ui); color: var(--ink); cursor: pointer; box-sizing: border-box; }
+  .tk-row:hover { background: color-mix(in srgb, var(--ink) 5%, transparent); }
+  .tk-row:focus-visible { outline: 2px solid var(--accent); outline-offset: -2px; }
+  .tk-row:disabled { cursor: default; }
+  .tk-row:disabled:hover { background: none; }
+  .tk-chip { width: 16px; height: 16px; flex: 0 0 auto; border-radius: 4px; border: 1px solid rgba(0, 0, 0, 0.15); box-sizing: border-box;
+    background-image: linear-gradient(45deg, #ccc 25%, transparent 25%, transparent 75%, #ccc 75%), linear-gradient(45deg, #ccc 25%, transparent 25%, transparent 75%, #ccc 75%); background-size: 8px 8px; background-position: 0 0, 4px 4px; position: relative; overflow: hidden; }
+  .tk-chip span { position: absolute; inset: 0; }
+  .tk-name { flex: 1 1 auto; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .tk-val { flex: 0 0 auto; color: var(--hint); font-size: 11px; font-variant-numeric: tabular-nums; }
+  .tk-ag { width: 22px; flex: 0 0 auto; text-align: center; font-size: 15px; line-height: 1; color: var(--ink); overflow: hidden; }
+  .tk-row.tall { height: auto; min-height: 36px; padding-top: 5px; padding-bottom: 5px; }
+  .tk-row.tall .tk-name { white-space: normal; line-height: 1.35; }
+  .tk-row.tall .tk-name small { display: block; color: var(--hint); font-size: 11px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .tk-note { padding: 4px 16px 6px; font-size: 11px; line-height: 1.5; color: var(--hint); }
   .side-tab { border: 0; background: none; padding: 5px 8px; border-radius: 6px; font: 500 12px var(--font-ui); color: var(--hint); cursor: pointer; }
   .side-tab:hover { color: var(--ink); }
   .side-tab[aria-selected="true"] { color: var(--heading); background: color-mix(in srgb, var(--ink) 6%, transparent); }
